@@ -1,0 +1,39 @@
+.usuario {
+  padding: 20px;
+  font-family: 'Times New Roman', serif;
+  text-align: center;
+  background: linear-gradient(to bottom, #fff8e1, #f4e4bc);
+  border-radius: 10px;
+  border: 2px solid #d4af37;
+  max-width: 400px;
+  margin: 0 auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.usuario h1 {
+  color: #5d4037;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.usuario label {
+  display: block;
+  margin-bottom: 15px;
+  color: #3e2723;
+  font-weight: bold;
+}
+
+.usuario input {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #8d6e63;
+  border-radius: 5px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.usuario p {
+  color: #5d4037;
+  font-size: 18px;
+  margin-top: 20px;
+}

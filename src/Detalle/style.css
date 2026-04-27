@@ -1,0 +1,46 @@
+.detalle {
+  padding: 20px;
+  text-align: center;
+  font-family: 'Times New Roman', serif;
+}
+
+.verse-detail {
+  border: 2px solid #d4af37;
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  background: linear-gradient(to bottom, #fff8e1, #f4e4bc);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+.verse-detail::before {
+  content: '';
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text fill="%23d4af37" font-size="50" y="60%">📜</text></svg>') no-repeat center;
+  opacity: 0.1;
+  pointer-events: none;
+}
+
+.verse-detail h2 {
+  color: #5d4037;
+  font-size: 2em;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.verse-text {
+  font-size: 20px;
+  line-height: 1.8;
+  color: #3e2723;
+  font-style: italic;
+  text-align: left;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 5px;
+}
